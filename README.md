@@ -1,4 +1,4 @@
-![ViewCount](http://bit.ly/merinorn-Github-Visits)
+![ViewCount](http://github.com/merinorn)
 # Konichiwa 👋
 
 
