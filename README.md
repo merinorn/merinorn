@@ -1,7 +1,7 @@
 # Konichiwa 👋
 
 <div align="center">
-![first gif](assets/robert.mp4)
+![first gif](assets/robert.gif)
 </div>
 
 </br>
