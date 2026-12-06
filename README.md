@@ -33,6 +33,8 @@
 </br>
 
 <a href="mailto:uvisnot99@gmail.com">
+ <img align="left" alt="Gmail" width="130" height="100" src="https://github.com/merinorn/merinorn/blob/master/assets/icons/gmail.png" />
+</a>
 
 
 *************
