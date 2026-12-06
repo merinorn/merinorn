@@ -1,4 +1,4 @@
-![ViewCount](http://github.com/merinorn)
+
 # Konichiwa 👋
 
 
