@@ -1,3 +1,4 @@
+![ViewCount](http://bit.ly/Thomas-Github-Visits)
 # Konichiwa 👋
 
 
