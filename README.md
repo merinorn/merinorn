@@ -1,7 +1,7 @@
 # Konichiwa 👋
 
 <div align="center">
-<img hight="300" width="700" alt="GIF" align="center" src="https://github.com/merinorn/merinorn/blob/master/assets/robert.mp4">
+![first gif](assets/robert.mp4)
 </div>
 
 </br>
@@ -13,7 +13,7 @@
 
 ### - I'm 19 years old and interested in tech, cars and bikes and lots of other stuff too :p
 
-<img hight="400" width="600" alt="GIF" align="center" src="https://github.com/merinorn/merinorn/blob/master/assets/patrick.gif">
+![second gif](assets/patrick.gif)
 
 ### - Learning :
 - ✨ Web Development
